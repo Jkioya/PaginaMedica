@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vitralia+ — Demo</title>
+  <meta name="description" content="Vitralia+ — Plataforma demo de análisis de heridas y predicción médica" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container" role="main">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">V+</div>
+        <div>
+          <h1>Vitralia+</h1>
+          <p>Análisis inteligente para el futuro de la atención médica</p>
+        </div>
+      </div>
+      <div style="text-align:right">
+        <span class="tag">Demo • Expo Innovación</span>
+      </div>
+    </header>
+
+    <section class="grid">
+      <!-- Columna izquierda principal -->
+      <div>
+        <!-- Hero / Intro -->
+        <div class="card hero">
+          <div class="hero-left">
+            <h2>Vitralia+ — Demo web</h2>
+            <p>Módulos: <strong>Analizador de heridas</strong> &middot; <strong>Predictor médico</strong></p>
+          </div>
+          <div style="text-align:right">
+            <small class="small-note">Proyecto por: Josué</small>
+          </div>
+        </div>
+
+        <!-- Sección: Analizador de heridas -->
+        <section class="card" aria-labelledby="analizador-title">
+          <h3 id="analizador-title">1. Analizador de heridas</h3>
+          <p class="small-note">Sube una foto para que Vitralia+ analice la herida y genere recomendaciones iniciales.</p>
+
+          <div style="display:flex;gap:12px;align-items:center;margin-top:12px" class="upload-area">
+            <div class="upload-preview">
+              <img id="preview" style="display:none; max-width: 100%; border-radius:8px;" />
+              <span style="color:var(--muted);font-size:13px">Previsualización</span>
+            </div>
+
+            <div style="flex:1">
+              <div style="display:flex;gap:8px;align-items:center;">
+                <label class="btn" for="fileInput" role="button">Subir imagen</label>
+                <input id="fileInput" type="file" accept="image/*" />
+                <button id="analyzeBtn" class="btn secondary">Analizar</button>
+              </div>
+              <div class="small-note">Ejemplos: cortes, raspaduras, quemaduras leves. <strong>No subir imágenes sensibles</strong>.</div>
+            </div>
+          </div>
+
+          <!-- Resultados -->
+          <div class="result" id="woundResults" aria-live="polite" style="margin-top:14px">
+            <div class="stat">
+              <h4>Tipo estimado</h4>
+              <p id="woundType">—</p>
+            </div>
+            <div class="stat">
+              <h4>Severidad</h4>
+              <p id="woundSeverity">—</p>
+            </div>
+            <div class="stat">
+              <h4>Recomendación inmediata</h4>
+              <p id="woundRec">—</p>
+            </div>
+            <div class="stat">
+              <h4>Confianza</h4>
+              <p id="woundConf">—</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sección: Predict-Med -->
+        <section class="card" aria-labelledby="predictor-title" style="margin-top:16px">
+          <h3 id="predictor-title">2. Predictor médico — Entrada de síntomas</h3>
+          <p class="small-note">Selecciona los síntomas y completa los datos básicos para que Vitralia+ entregue una predicción y nivel de urgencia.</p>
+
+          <div style="margin-top:10px">
+            <div class="field">
+              <label for="age">Edad</label>
+              <input id="age" type="number" min="0" max="120" placeholder="Ej. 25" />
+            </div>
+
+            <div class="field">
+              <label for="temp">Temperatura (°C)</label>
+              <input id="temp" type="number" step="0.1" placeholder="Ej. 37.5" />
+            </div>
+
+            <div class="field">
+              <label>Síntomas</label>
+              <div id="symptomsContainer" style="display:grid;grid-template-columns:repeat(2,1fr);gap:4px">
+                <label><input type="checkbox" value="tos"> Tos</label>
+                <label><input type="checkbox" value="dolor de cabeza"> Dolor de cabeza</label>
+                <label><input type="checkbox" value="fatiga"> Fatiga</label>
+                <label><input type="checkbox" value="mareo"> Mareo</label>
+                <label><input type="checkbox" value="nausea"> Náusea</label>
+                <label><input type="checkbox" value="vomito"> Vómito</label>
+                <label><input type="checkbox" value="diarrea"> Diarrea</label>
+                <label><input type="checkbox" value="dolor abdominal"> Dolor abdominal</label>
+                <label><input type="checkbox" value="fiebre"> Fiebre</label>
+                <label><input type="checkbox" value="opresion toracica"> Opresión torácica</label>
+                <label><input type="checkbox" value="dificultad respiratoria"> Dificultad respiratoria</label>
+                <label><input type="checkbox" value="sibilancias"> Sibilancias</label>
+                <label><input type="checkbox" value="ronchas"> Ronchas</label>
+                <label><input type="checkbox" value="picazon"> Picazón</label>
+                <label><input type="checkbox" value="inflamacion"> Inflamación</label>
+                <label><input type="checkbox" value="palidez"> Palidez</label>
+                <label><input type="checkbox" value="lagrimeo"> Lagrimeo</label>
+                <label><input type="checkbox" value="ojo rojo"> Ojo rojo</label>
+                <label><input type="checkbox" value="dolor al orinar"> Dolor al orinar</label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="days">Días de evolución</label>
+              <input id="days" type="number" min="0" max="365" placeholder="Ej. 2" />
+            </div>
+
+            <div style="display:flex;gap:8px;align-items:center;margin-top:8px">
+              <button id="predictBtn" class="btn">Predecir</button>
+              <button id="resetBtn" class="btn secondary">Limpiar</button>
+            </div>
+
+            <div id="predictResult" style="margin-top:14px;display:none">
+              <div class="card" style="background:linear-gradient(180deg, rgba(11,102,195,0.03), transparent);">
+                <h4>Resultado</h4>
+                <p id="diagSummary" style="margin:8px 0 0 0;color:var(--muted)">—</p>
+                <p style="margin:8px 0 0 0;font-weight:600" id="urgency">—</p>
+                <p class="small-note" id="advice">—</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sección: flujo / explicación -->
+        <section class="card" style="margin-top:16px">
+          <h3>Flujo de Vitralia+</h3>
+          <p class="small-note">Captura → Análisis → Diagnóstico → Recomendación</p>
+        </section>
+      </div>
+
+      <!-- Columna derecha (resumen / acciones) -->
+      <aside>
+        <div class="card">
+          <h4>Contacto</h4>
+          <p class="small-note">Presentador: Josué</p>
+          <p class="small-note">Proyecto: Vitralia+ — Un paso más hacia el futuro</p>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      Vitralia+ • Un paso más hacia el futuro. • Demo para Expo Innovación
+    </footer>
+  </div>
+
+  <!-- TensorFlow.js -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.21.0/dist/tf.min.js"></script>
+
+  <!-- Teachable Machine image helper -->
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

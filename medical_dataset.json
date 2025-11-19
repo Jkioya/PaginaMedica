@@ -1,0 +1,197 @@
+[
+  {"age": 23, "temperature": 37.6, "symptoms": ["tos", "fatiga"], "days": 2, "diagnosis": "Infección respiratoria leve", "urgency": "Media"},
+  {"age": 34, "temperature": 38.2, "symptoms": ["tos", "dolor de cabeza", "dolor muscular"], "days": 3, "diagnosis": "Gripe / Influenza", "urgency": "Alta"},
+  {"age": 28, "temperature": 36.9, "symptoms": ["mareo", "sed", "fatiga"], "days": 1, "diagnosis": "Deshidratación", "urgency": "Media"},
+  {"age": 41, "temperature": 37.4, "symptoms": ["dolor abdominal", "náusea"], "days": 2, "diagnosis": "Malestar gastrointestinal", "urgency": "Media"},
+  {"age": 19, "temperature": 36.8, "symptoms": ["dolor general"], "days": 1, "diagnosis": "Dolor inespecífico", "urgency": "Baja"},
+  
+  {"age": 30, "temperature": 37.8, "symptoms": ["tos", "fiebre leve"], "days": 3, "diagnosis": "Infección respiratoria leve", "urgency": "Media"},
+  {"age": 45, "temperature": 38.5, "symptoms": ["dolor de cabeza", "fiebre alta", "dolor muscular"], "days": 4, "diagnosis": "Gripe / Influenza", "urgency": "Alta"},
+  {"age": 22, "temperature": 37.0, "symptoms": ["sed", "mareo", "fatiga"], "days": 2, "diagnosis": "Deshidratación", "urgency": "Media"},
+  {"age": 36, "temperature": 37.3, "symptoms": ["diarrea", "dolor abdominal"], "days": 1, "diagnosis": "Malestar gastrointestinal", "urgency": "Media"},
+  {"age": 27, "temperature": 36.7, "symptoms": ["dolor general"], "days": 1, "diagnosis": "Dolor inespecífico", "urgency": "Baja"},
+  
+  {"age": 21, "temperature": 37.5, "symptoms": ["tos", "dolor de garganta"], "days": 2, "diagnosis": "Infección respiratoria leve", "urgency": "Media"},
+  {"age": 39, "temperature": 38.0, "symptoms": ["fiebre", "dolor muscular", "dolor de cabeza"], "days": 3, "diagnosis": "Gripe / Influenza", "urgency": "Alta"},
+  {"age": 31, "temperature": 36.9, "symptoms": ["sed", "fatiga"], "days": 2, "diagnosis": "Deshidratación", "urgency": "Media"},
+  {"age": 26, "temperature": 37.2, "symptoms": ["náusea", "vómito"], "days": 1, "diagnosis": "Malestar gastrointestinal", "urgency": "Media"},
+  {"age": 18, "temperature": 36.8, "symptoms": ["dolor general"], "days": 1, "diagnosis": "Dolor inespecífico", "urgency": "Baja"},
+  
+  {"age": 25, "temperature": 37.6, "symptoms": ["tos", "fatiga"], "days": 2, "diagnosis": "Infección respiratoria leve", "urgency": "Media"},
+  {"age": 44, "temperature": 38.3, "symptoms": ["fiebre", "dolor de cabeza", "dolor muscular"], "days": 4, "diagnosis": "Gripe / Influenza", "urgency": "Alta"},
+  {"age": 29, "temperature": 37.1, "symptoms": ["sed", "mareo"], "days": 2, "diagnosis": "Deshidratación", "urgency": "Media"},
+  {"age": 33, "temperature": 37.4, "symptoms": ["diarrea", "dolor abdominal"], "days": 1, "diagnosis": "Malestar gastrointestinal", "urgency": "Media"},
+  {"age": 20, "temperature": 36.8, "symptoms": ["dolor general"], "days": 1, "diagnosis": "Dolor inespecífico", "urgency": "Baja"},
+  
+  {"age": 22, "temperature": 37.7, "symptoms": ["tos", "dolor de garganta"], "days": 2, "diagnosis": "Infección respiratoria leve", "urgency": "Media"},
+  {"age": 40, "temperature": 38.4, "symptoms": ["fiebre alta", "dolor de cabeza", "dolor muscular"], "days": 3, "diagnosis": "Gripe / Influenza", "urgency": "Alta"},
+  {"age": 32, "temperature": 37.0, "symptoms": ["mareo", "sed"], "days": 2, "diagnosis": "Deshidratación", "urgency": "Media"},
+  {"age": 37, "temperature": 37.3, "symptoms": ["dolor abdominal", "vómito"], "days": 1, "diagnosis": "Malestar gastrointestinal", "urgency": "Media"},
+  {"age": 19, "temperature": 36.7, "symptoms": ["dolor general"], "days": 1, "diagnosis": "Dolor inespecífico", "urgency": "Baja"},
+  
+  {"age": 24, "temperature": 37.5, "symptoms": ["tos", "fatiga"], "days": 2, "diagnosis": "Infección respiratoria leve", "urgency": "Media"},
+  {"age": 43, "temperature": 38.1, "symptoms": ["dolor de cabeza", "fiebre", "dolor muscular"], "days": 3, "diagnosis": "Gripe / Influenza", "urgency": "Alta"},
+  {"age": 28, "temperature": 36.9, "symptoms": ["sed", "fatiga"], "days": 2, "diagnosis": "Deshidratación", "urgency": "Media"},
+  {"age": 34, "temperature": 37.2, "symptoms": ["diarrea", "dolor abdominal"], "days": 1, "diagnosis": "Malestar gastrointestinal", "urgency": "Media"},
+  {"age": 21, "temperature": 36.8, "symptoms": ["dolor general"], "days": 1, "diagnosis": "Dolor inespecífico", "urgency": "Baja"},
+  
+  {"age": 26, "temperature": 37.6, "symptoms": ["tos", "dolor de garganta"], "days": 2, "diagnosis": "Infección respiratoria leve", "urgency": "Media"},
+  {"age": 41, "temperature": 38.5, "symptoms": ["fiebre alta", "dolor muscular", "dolor de cabeza"], "days": 4, "diagnosis": "Gripe / Influenza", "urgency": "Alta"},
+  {"age": 30, "temperature": 37.1, "symptoms": ["sed", "mareo"], "days": 2, "diagnosis": "Deshidratación", "urgency": "Media"},
+  {"age": 35, "temperature": 37.3, "symptoms": ["náusea", "dolor abdominal"], "days": 1, "diagnosis": "Malestar gastrointestinal", "urgency": "Media"},
+  {"age": 18, "temperature": 36.8, "symptoms": ["dolor general"], "days": 1, "diagnosis": "Dolor inespecífico", "urgency": "Baja"},
+  
+  {"age": 25, "temperature": 37.7, "symptoms": ["tos", "fatiga"], "days": 2, "diagnosis": "Infección respiratoria leve", "urgency": "Media"},
+  {"age": 44, "temperature": 38.2, "symptoms": ["dolor de cabeza", "fiebre", "dolor muscular"], "days": 3, "diagnosis": "Gripe / Influenza", "urgency": "Alta"},
+  {"age": 29, "temperature": 37.0, "symptoms": ["mareo", "sed"], "days": 2, "diagnosis": "Deshidratación", "urgency": "Media"},
+  {"age": 36, "temperature": 37.3, "symptoms": ["diarrea", "dolor abdominal"], "days": 1, "diagnosis": "Malestar gastrointestinal", "urgency": "Media"},
+  {"age": 20, "temperature": 36.7, "symptoms": ["dolor general"], "days": 1, "diagnosis": "Dolor inespecífico", "urgency": "Baja"},
+
+
+
+    {"age": 22, "temperature": 36.8, "symptoms": ["picazón", "estornudos", "lagrimeo"], "days": 1, "diagnosis": "Alergia leve", "urgency": "Baja"},
+    {"age": 28, "temperature": 37.2, "symptoms": ["dolor al orinar", "micción frecuente"], "days": 2, "diagnosis": "Infección urinaria", "urgency": "Media"},
+    {"age": 35, "temperature": 36.9, "symptoms": ["dolor de cabeza intenso", "náusea"], "days": 1, "diagnosis": "Migraña", "urgency": "Media"},
+    {"age": 19, "temperature": 36.7, "symptoms": ["moretón", "dolor localizado"], "days": 1, "diagnosis": "Fractura / contusión leve", "urgency": "Media"},
+    {"age": 31, "temperature": 37.1, "symptoms": ["ojos rojos", "picazón ocular", "lagrimeo"], "days": 2, "diagnosis": "Conjuntivitis", "urgency": "Media"},
+    {"age": 27, "temperature": 36.8, "symptoms": ["palpitaciones", "tensión", "insomnio"], "days": 3, "diagnosis": "Estrés / ansiedad leve", "urgency": "Baja"},
+  
+    {"age": 24, "temperature": 36.9, "symptoms": ["estornudos", "picazón", "secreción nasal"], "days": 2, "diagnosis": "Alergia leve", "urgency": "Baja"},
+    {"age": 29, "temperature": 37.4, "symptoms": ["dolor lumbar", "orina turbia"], "days": 3, "diagnosis": "Infección urinaria", "urgency": "Media"},
+    {"age": 37, "temperature": 37.0, "symptoms": ["cefalea intensa", "náusea", "fotofobia"], "days": 1, "diagnosis": "Migraña", "urgency": "Media"},
+    {"age": 20, "temperature": 36.8, "symptoms": ["dolor leve", "moretón visible"], "days": 2, "diagnosis": "Fractura / contusión leve", "urgency": "Media"},
+    {"age": 33, "temperature": 37.2, "symptoms": ["ojos irritados", "lagrimeo constante"], "days": 2, "diagnosis": "Conjuntivitis", "urgency": "Media"},
+    {"age": 26, "temperature": 36.7, "symptoms": ["ansiedad", "insomnio", "tensión muscular"], "days": 3, "diagnosis": "Estrés / ansiedad leve", "urgency": "Baja"},
+  
+    {"age": 21, "temperature": 36.8, "symptoms": ["lagrimeo", "estornudos"], "days": 1, "diagnosis": "Alergia leve", "urgency": "Baja"},
+    {"age": 32, "temperature": 37.3, "symptoms": ["micción frecuente", "dolor al orinar"], "days": 2, "diagnosis": "Infección urinaria", "urgency": "Media"},
+    {"age": 38, "temperature": 37.1, "symptoms": ["dolor de cabeza fuerte", "náusea"], "days": 1, "diagnosis": "Migraña", "urgency": "Media"},
+    {"age": 19, "temperature": 36.8, "symptoms": ["moretón", "dolor localizado"], "days": 1, "diagnosis": "Fractura / contusión leve", "urgency": "Media"},
+    {"age": 34, "temperature": 37.0, "symptoms": ["ojos rojos", "picazón ocular"], "days": 2, "diagnosis": "Conjuntivitis", "urgency": "Media"},
+    {"age": 25, "temperature": 36.7, "symptoms": ["palpitaciones", "tensión", "dolor de cabeza leve"], "days": 3, "diagnosis": "Estrés / ansiedad leve", "urgency": "Baja"},
+  
+    {"age": 23, "temperature": 36.9, "symptoms": ["estornudos", "lagrimeo", "nariz congestionada"], "days": 2, "diagnosis": "Alergia leve", "urgency": "Baja"},
+    {"age": 30, "temperature": 37.2, "symptoms": ["dolor lumbar", "orina turbia"], "days": 2, "diagnosis": "Infección urinaria", "urgency": "Media"},
+    {"age": 36, "temperature": 37.1, "symptoms": ["cefalea intensa", "náusea"], "days": 1, "diagnosis": "Migraña", "urgency": "Media"},
+    {"age": 20, "temperature": 36.8, "symptoms": ["dolor localizado", "moretón visible"], "days": 1, "diagnosis": "Fractura / contusión leve", "urgency": "Media"},
+    {"age": 32, "temperature": 37.0, "symptoms": ["ojos irritados", "lagrimeo"], "days": 2, "diagnosis": "Conjuntivitis", "urgency": "Media"},
+    {"age": 27, "temperature": 36.7, "symptoms": ["insomnio", "tensión", "palpitaciones"], "days": 3, "diagnosis": "Estrés / ansiedad leve", "urgency": "Baja"},
+  
+    {"age": 24, "temperature": 36.8, "symptoms": ["picazón", "estornudos", "lagrimeo"], "days": 1, "diagnosis": "Alergia leve", "urgency": "Baja"},
+    {"age": 33, "temperature": 37.3, "symptoms": ["dolor al orinar", "micción frecuente"], "days": 2, "diagnosis": "Infección urinaria", "urgency": "Media"},
+    {"age": 39, "temperature": 37.1, "symptoms": ["dolor de cabeza intenso", "náusea"], "days": 1, "diagnosis": "Migraña", "urgency": "Media"},
+    {"age": 21, "temperature": 36.8, "symptoms": ["moretón", "dolor leve"], "days": 1, "diagnosis": "Fractura / contusión leve", "urgency": "Media"},
+    {"age": 34, "temperature": 37.2, "symptoms": ["ojos rojos", "picazón ocular"], "days": 2, "diagnosis": "Conjuntivitis", "urgency": "Media"},
+    {"age": 26, "temperature": 36.7, "symptoms": ["tensión", "insomnio", "palpitaciones"], "days": 3, "diagnosis": "Estrés / ansiedad leve", "urgency": "Baja"},
+  
+    {"age": 25, "temperature": 36.8, "symptoms": ["estornudos", "picazón"], "days": 2, "diagnosis": "Alergia leve", "urgency": "Baja"},
+    {"age": 31, "temperature": 37.3, "symptoms": ["dolor al orinar", "dolor lumbar"], "days": 2, "diagnosis": "Infección urinaria", "urgency": "Media"},
+    {"age": 37, "temperature": 37.0, "symptoms": ["cefalea", "náusea", "fotofobia"], "days": 1, "diagnosis": "Migraña", "urgency": "Media"},
+    {"age": 22, "temperature": 36.8, "symptoms": ["moretón", "dolor leve"], "days": 1, "diagnosis": "Fractura / contusión leve", "urgency": "Media"},
+    {"age": 35, "temperature": 37.2, "symptoms": ["ojos irritados", "lagrimeo"], "days": 2, "diagnosis": "Conjuntivitis", "urgency": "Media"},
+    {"age": 28, "temperature": 36.7, "symptoms": ["ansiedad", "tensión", "insomnio"], "days": 3, "diagnosis": "Estrés / ansiedad leve", "urgency": "Baja"},
+  
+    {"age": 23, "temperature": 36.9, "symptoms": ["picazón", "lagrimeo"], "days": 1, "diagnosis": "Alergia leve", "urgency": "Baja"},
+    {"age": 32, "temperature": 37.3, "symptoms": ["dolor al orinar", "micción frecuente"], "days": 2, "diagnosis": "Infección urinaria", "urgency": "Media"},
+    {"age": 38, "temperature": 37.1, "symptoms": ["dolor de cabeza intenso", "náusea"], "days": 1, "diagnosis": "Migraña", "urgency": "Media"},
+    {"age": 21, "temperature": 36.8, "symptoms": ["moretón", "dolor localizado"], "days": 1, "diagnosis": "Fractura / contusión leve", "urgency": "Media"},
+    {"age": 33, "temperature": 37.2, "symptoms": ["ojos rojos", "picazón ocular"], "days": 2, "diagnosis": "Conjuntivitis", "urgency": "Media"},
+    {"age": 27, "temperature": 36.7, "symptoms": ["insomnio", "palpitaciones", "tensión"], "days": 3, "diagnosis": "Estrés / ansiedad leve", "urgency": "Baja"},
+ 
+    
+
+
+        {"age": 35, "temperature": 38.2, "symptoms": ["tos", "fiebre", "dolor torácico"], "days": 3, "diagnosis": "Neumonía leve", "urgency": "Alta"},
+        {"age": 28, "temperature": 38.5, "symptoms": ["diarrea", "náusea", "dolor abdominal"], "days": 2, "diagnosis": "Gastroenteritis aguda", "urgency": "Media"},
+        {"age": 50, "temperature": 37.8, "symptoms": ["dolor de cabeza", "mareo", "palpitaciones"], "days": 1, "diagnosis": "Hipertensión / crisis leve", "urgency": "Alta"},
+        {"age": 42, "temperature": 38.0, "symptoms": ["enrojecimiento", "hinchazón", "dolor localizado"], "days": 2, "diagnosis": "Infección de piel severa", "urgency": "Alta"},
+        {"age": 47, "temperature": 37.9, "symptoms": ["sed excesiva", "micción frecuente", "cansancio"], "days": 3, "diagnosis": "Diabetes (control insuficiente)", "urgency": "Media"},
+        {"age": 30, "temperature": 36.9, "symptoms": ["dolor intenso", "deformidad en extremidad", "hinchazón"], "days": 1, "diagnosis": "Fractura complicada", "urgency": "Alta"},
+      
+        {"age": 33, "temperature": 38.1, "symptoms": ["fiebre", "tos productiva", "dolor torácico"], "days": 3, "diagnosis": "Neumonía leve", "urgency": "Alta"},
+        {"age": 26, "temperature": 38.6, "symptoms": ["vómito", "diarrea", "calambres abdominales"], "days": 2, "diagnosis": "Gastroenteritis aguda", "urgency": "Media"},
+        {"age": 55, "temperature": 38.0, "symptoms": ["mareo", "palpitaciones", "dolor cabeza"], "days": 1, "diagnosis": "Hipertensión / crisis leve", "urgency": "Alta"},
+        {"age": 40, "temperature": 38.2, "symptoms": ["eritema", "pus", "dolor localizado"], "days": 2, "diagnosis": "Infección de piel severa", "urgency": "Alta"},
+        {"age": 45, "temperature": 37.8, "symptoms": ["fatiga", "sed excesiva", "visión borrosa"], "days": 3, "diagnosis": "Diabetes (control insuficiente)", "urgency": "Media"},
+        {"age": 32, "temperature": 37.0, "symptoms": ["dolor intenso", "hematoma grande", "deformidad"], "days": 1, "diagnosis": "Fractura complicada", "urgency": "Alta"},
+      
+        {"age": 38, "temperature": 38.3, "symptoms": ["tos con flema", "fiebre alta", "cansancio"], "days": 3, "diagnosis": "Neumonía leve", "urgency": "Alta"},
+        {"age": 29, "temperature": 38.7, "symptoms": ["náusea", "vómito", "diarrea frecuente"], "days": 2, "diagnosis": "Gastroenteritis aguda", "urgency": "Media"},
+        {"age": 53, "temperature": 37.9, "symptoms": ["dolor cabeza", "mareo", "palpitaciones"], "days": 1, "diagnosis": "Hipertensión / crisis leve", "urgency": "Alta"},
+        {"age": 41, "temperature": 38.1, "symptoms": ["infección", "dolor intenso", "hinchazón"], "days": 2, "diagnosis": "Infección de piel severa", "urgency": "Alta"},
+        {"age": 46, "temperature": 37.9, "symptoms": ["sed excesiva", "cansancio", "micción frecuente"], "days": 3, "diagnosis": "Diabetes (control insuficiente)", "urgency": "Media"},
+        {"age": 33, "temperature": 36.9, "symptoms": ["dolor extremo", "deformidad", "hematoma"], "days": 1, "diagnosis": "Fractura complicada", "urgency": "Alta"},
+      
+        {"age": 36, "temperature": 38.2, "symptoms": ["fiebre", "tos", "fatiga"], "days": 3, "diagnosis": "Neumonía leve", "urgency": "Alta"},
+        {"age": 27, "temperature": 38.5, "symptoms": ["diarrea", "calambres", "vómito"], "days": 2, "diagnosis": "Gastroenteritis aguda", "urgency": "Media"},
+        {"age": 51, "temperature": 38.0, "symptoms": ["mareo", "dolor cabeza", "palpitaciones"], "days": 1, "diagnosis": "Hipertensión / crisis leve", "urgency": "Alta"},
+        {"age": 43, "temperature": 38.2, "symptoms": ["enrojecimiento", "pus", "dolor"], "days": 2, "diagnosis": "Infección de piel severa", "urgency": "Alta"},
+        {"age": 48, "temperature": 37.9, "symptoms": ["fatiga", "sed excesiva", "visión borrosa"], "days": 3, "diagnosis": "Diabetes (control insuficiente)", "urgency": "Media"},
+        {"age": 31, "temperature": 36.9, "symptoms": ["dolor intenso", "moretón grande", "deformidad"], "days": 1, "diagnosis": "Fractura complicada", "urgency": "Alta"},
+      
+        {"age": 37, "temperature": 38.3, "symptoms": ["tos productiva", "fiebre alta", "dolor torácico"], "days": 3, "diagnosis": "Neumonía leve", "urgency": "Alta"},
+        {"age": 28, "temperature": 38.6, "symptoms": ["vómito", "diarrea", "dolor abdominal intenso"], "days": 2, "diagnosis": "Gastroenteritis aguda", "urgency": "Media"},
+        {"age": 52, "temperature": 38.0, "symptoms": ["dolor de cabeza", "mareo", "palpitaciones"], "days": 1, "diagnosis": "Hipertensión / crisis leve", "urgency": "Alta"},
+        {"age": 44, "temperature": 38.2, "symptoms": ["hinchazón", "enrojecimiento", "dolor"], "days": 2, "diagnosis": "Infección de piel severa", "urgency": "Alta"},
+        {"age": 49, "temperature": 37.9, "symptoms": ["sed excesiva", "fatiga", "micción frecuente"], "days": 3, "diagnosis": "Diabetes (control insuficiente)", "urgency": "Media"},
+        {"age": 34, "temperature": 36.9, "symptoms": ["dolor fuerte", "hematoma", "deformidad"], "days": 1, "diagnosis": "Fractura complicada", "urgency": "Alta"},
+      
+        {"age": 39, "temperature": 38.2, "symptoms": ["fiebre", "tos con flema", "cansancio"], "days": 3, "diagnosis": "Neumonía leve", "urgency": "Alta"},
+        {"age": 29, "temperature": 38.5, "symptoms": ["diarrea intensa", "vómito", "dolor abdominal"], "days": 2, "diagnosis": "Gastroenteritis aguda", "urgency": "Media"},
+        {"age": 50, "temperature": 38.0, "symptoms": ["dolor cabeza", "mareo", "palpitaciones"], "days": 1, "diagnosis": "Hipertensión / crisis leve", "urgency": "Alta"},
+        {"age": 42, "temperature": 38.2, "symptoms": ["pus", "enrojecimiento", "dolor"], "days": 2, "diagnosis": "Infección de piel severa", "urgency": "Alta"},
+        {"age": 47, "temperature": 37.9, "symptoms": ["fatiga", "sed excesiva", "visión borrosa"], "days": 3, "diagnosis": "Diabetes (control insuficiente)", "urgency": "Media"},
+        {"age": 32, "temperature": 36.9, "symptoms": ["dolor intenso", "hematoma grande", "deformidad"], "days": 1, "diagnosis": "Fractura complicada", "urgency": "Alta"},
+
+
+
+            {"age": 25, "temperature": 37.5, "symptoms": ["tos", "dificultad respiratoria", "opresión torácica"], "days": 2, "diagnosis": "Asma exacerbada", "urgency": "Alta"},
+            {"age": 32, "temperature": 38.2, "symptoms": ["dolor al orinar", "orina turbia", "fiebre"], "days": 3, "diagnosis": "Infección urinaria severa", "urgency": "Alta"},
+            {"age": 29, "temperature": 37.0, "symptoms": ["dolor de cabeza intenso", "nausea", "fotofobia"], "days": 1, "diagnosis": "Migraña crónica", "urgency": "Media"},
+            {"age": 40, "temperature": 37.8, "symptoms": ["ronchas", "picazón", "inflamación"], "days": 1, "diagnosis": "Alergia aguda", "urgency": "Alta"},
+            {"age": 35, "temperature": 38.5, "symptoms": ["fiebre alta", "dolor abdominal", "diarrea"], "days": 3, "diagnosis": "Fiebre tifoidea", "urgency": "Alta"},
+            {"age": 45, "temperature": 36.8, "symptoms": ["cansancio extremo", "palidez", "mareo"], "days": 5, "diagnosis": "Anemia severa", "urgency": "Media"},
+            {"age": 50, "temperature": 37.9, "symptoms": ["tos crónica", "dificultad respiratoria", "sibilancias"], "days": 4, "diagnosis": "Bronquitis crónica", "urgency": "Media"},
+            {"age": 28, "temperature": 37.7, "symptoms": ["ojo rojo", "picazón intensa", "lagrimeo"], "days": 2, "diagnosis": "Conjuntivitis severa", "urgency": "Media"},
+          
+            {"age": 26, "temperature": 37.6, "symptoms": ["opresión torácica", "tos seca", "dificultad respiratoria"], "days": 2, "diagnosis": "Asma exacerbada", "urgency": "Alta"},
+            {"age": 33, "temperature": 38.1, "symptoms": ["dolor lumbar", "orina con sangre", "fiebre moderada"], "days": 3, "diagnosis": "Infección urinaria severa", "urgency": "Alta"},
+            {"age": 30, "temperature": 37.0, "symptoms": ["cefalea intensa", "mareo", "nausea"], "days": 1, "diagnosis": "Migraña crónica", "urgency": "Media"},
+            {"age": 41, "temperature": 37.7, "symptoms": ["inflamación", "ronchas", "erupción"], "days": 1, "diagnosis": "Alergia aguda", "urgency": "Alta"},
+            {"age": 36, "temperature": 38.4, "symptoms": ["fiebre alta", "dolor abdominal", "vómito"], "days": 3, "diagnosis": "Fiebre tifoidea", "urgency": "Alta"},
+            {"age": 46, "temperature": 36.9, "symptoms": ["palidez", "cansancio extremo", "mareo"], "days": 5, "diagnosis": "Anemia severa", "urgency": "Media"},
+            {"age": 51, "temperature": 37.8, "symptoms": ["tos persistente", "dificultad respiratoria", "sibilancias"], "days": 4, "diagnosis": "Bronquitis crónica", "urgency": "Media"},
+            {"age": 29, "temperature": 37.6, "symptoms": ["ojo rojo", "lagrimeo constante", "picazón intensa"], "days": 2, "diagnosis": "Conjuntivitis severa", "urgency": "Media"},
+          
+            {"age": 27, "temperature": 37.5, "symptoms": ["dificultad respiratoria", "tos seca", "fatiga"], "days": 2, "diagnosis": "Asma exacerbada", "urgency": "Alta"},
+            {"age": 34, "temperature": 38.3, "symptoms": ["dolor al orinar", "fiebre alta", "orina turbia"], "days": 3, "diagnosis": "Infección urinaria severa", "urgency": "Alta"},
+            {"age": 31, "temperature": 37.0, "symptoms": ["dolor de cabeza severo", "nausea", "fotofobia"], "days": 1, "diagnosis": "Migraña crónica", "urgency": "Media"},
+            {"age": 42, "temperature": 37.6, "symptoms": ["ronchas", "inflamación", "picazón"], "days": 1, "diagnosis": "Alergia aguda", "urgency": "Alta"},
+            {"age": 37, "temperature": 38.5, "symptoms": ["fiebre alta", "dolor abdominal", "diarrea frecuente"], "days": 3, "diagnosis": "Fiebre tifoidea", "urgency": "Alta"},
+            {"age": 47, "temperature": 36.9, "symptoms": ["cansancio extremo", "palidez", "mareo"], "days": 5, "diagnosis": "Anemia severa", "urgency": "Media"},
+            {"age": 52, "temperature": 37.8, "symptoms": ["tos crónica", "dificultad respiratoria", "sibilancias persistentes"], "days": 4, "diagnosis": "Bronquitis crónica", "urgency": "Media"},
+            {"age": 30, "temperature": 37.7, "symptoms": ["ojo rojo", "picazón", "lagrimeo"], "days": 2, "diagnosis": "Conjuntivitis severa", "urgency": "Media"},
+          
+            {"age": 28, "temperature": 37.5, "symptoms": ["tos seca", "opresión torácica", "fatiga"], "days": 2, "diagnosis": "Asma exacerbada", "urgency": "Alta"},
+            {"age": 35, "temperature": 38.2, "symptoms": ["dolor abdominal", "fiebre", "orina turbia"], "days": 3, "diagnosis": "Infección urinaria severa", "urgency": "Alta"},
+            {"age": 32, "temperature": 37.0, "symptoms": ["cefalea intensa", "fotofobia", "nausea"], "days": 1, "diagnosis": "Migraña crónica", "urgency": "Media"},
+            {"age": 43, "temperature": 37.7, "symptoms": ["inflamación", "ronchas", "picazón"], "days": 1, "diagnosis": "Alergia aguda", "urgency": "Alta"},
+            {"age": 38, "temperature": 38.3, "symptoms": ["fiebre alta", "diarrea", "dolor abdominal"], "days": 3, "diagnosis": "Fiebre tifoidea", "urgency": "Alta"},
+            {"age": 48, "temperature": 36.8, "symptoms": ["palidez", "cansancio extremo", "mareo"], "days": 5, "diagnosis": "Anemia severa", "urgency": "Media"},
+            {"age": 53, "temperature": 37.9, "symptoms": ["tos crónica", "dificultad respiratoria", "sibilancias persistentes"], "days": 4, "diagnosis": "Bronquitis crónica", "urgency": "Media"},
+            {"age": 31, "temperature": 37.6, "symptoms": ["ojo rojo", "lagrimeo", "picazón"], "days": 2, "diagnosis": "Conjuntivitis severa", "urgency": "Media"},
+          
+            {"age": 26, "temperature": 37.5, "symptoms": ["dificultad respiratoria", "tos seca", "fatiga"], "days": 2, "diagnosis": "Asma exacerbada", "urgency": "Alta"},
+            {"age": 33, "temperature": 38.2, "symptoms": ["orina turbia", "dolor al orinar", "fiebre"], "days": 3, "diagnosis": "Infección urinaria severa", "urgency": "Alta"},
+            {"age": 30, "temperature": 37.0, "symptoms": ["dolor cabeza", "fotofobia", "nausea"], "days": 1, "diagnosis": "Migraña crónica", "urgency": "Media"},
+            {"age": 44, "temperature": 37.6, "symptoms": ["ronchas", "inflamación", "picazón intensa"], "days": 1, "diagnosis": "Alergia aguda", "urgency": "Alta"},
+            {"age": 39, "temperature": 38.4, "symptoms": ["fiebre", "diarrea", "dolor abdominal"], "days": 3, "diagnosis": "Fiebre tifoidea", "urgency": "Alta"},
+            {"age": 49, "temperature": 36.9, "symptoms": ["cansancio extremo", "palidez", "mareo"], "days": 5, "diagnosis": "Anemia severa", "urgency": "Media"},
+            {"age": 54, "temperature": 37.8, "symptoms": ["tos crónica", "dificultad respiratoria", "sibilancias persistentes"], "days": 4, "diagnosis": "Bronquitis crónica", "urgency": "Media"},
+            {"age": 32, "temperature": 37.7, "symptoms": ["ojo rojo", "picazón intensa", "lagrimeo constante"], "days": 2, "diagnosis": "Conjuntivitis severa", "urgency": "Media"}
+          
+          
+    
+      
+  
+]
